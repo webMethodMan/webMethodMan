@@ -28,4 +28,4 @@ I design the deterministic foundations for autonomous enterprise systems. As a P
 
 ---
 
-Principal Solution Architect | Technical Visionary | [webmethodman.com](https://www.webmethodman.com)
+Principal AI Security & Integration Architect | [webmethodman.com](https://www.webmethodman.com)

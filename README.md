@@ -26,5 +26,10 @@ I design the deterministic foundations for autonomous enterprise systems. As a P
 
 * **Hedera Mirror Nodes:** Utilizing DLT for immutable forensic proof-of-intent.
 
+## Open Audit & Standards
+
+- **ASIN-HHC Committee:** Founding Human Committee Member (active seat, credited as Theo Ezell, AI Security Architect (webMethodMan)), contributing verbatim technical verdicts and ledger-backed conformance reviews ([asin-hhc.org/committee](https://asin-hhc.org/committee)).
+- **IETF WIMSE Interop:** Lead author on `draft-ezell-wimse-delegation-interop-profile` (with co-author), backed by CI-validated conformance fixtures and negative test vectors ([wimse-delegation-interop-profile](https://github.com/webMethodMan/wimse-delegation-interop-profile)).
+
 ***
 *Principal Solution Architect | Technical Diplomat* — [webmethodman.com](https://www.webmethodman.com)

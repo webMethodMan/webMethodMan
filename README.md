@@ -1,6 +1,7 @@
 # Sovereign Spine & Agentic Governance
 
 I design the deterministic foundations for autonomous enterprise systems. As a Principal Architect, I bridge the gap between legacy integration and high-assurance silicon-level trust.
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--4109--4033-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-4109-4033)
 
 ## Open Audit & Standards
 

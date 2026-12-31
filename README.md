@@ -14,7 +14,9 @@ Through **Ezell Applied Intelligence**, I take on select fixed-scope engagements
 - **Interoperability Readiness** — evaluating delegation chains, DPoP/PoP controls, and fail-closed revocation against `draft-ezell-wimse-delegation-interop-profile`
 - **Advisory & Speaking** — technical deep dives for engineering and security teams
 
-[Book a 20-Minute call](https://calendar.app.google/Vp7yFC7SjZmKthqJ9) to discuss a review, advisory engagement, or role — or reach out via [webmethodman.com](https://webmethodman.com) or LinkedIn.
+[Book a 20-minute call](https://calendar.app.google/Vp7yFC7SjZmKthqJ9) to discuss a review, advisory engagement, or role — or reach out via [webmethodman.com](https://webmethodman.com) or [LinkedIn](https://linkedin.com/in/theoezell).
+
+---
 
 ## Open Audit & Standards
 

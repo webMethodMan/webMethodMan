@@ -4,6 +4,18 @@ I design the deterministic foundations for autonomous enterprise systems. As a P
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--4109--4033-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-4109-4033)
 
+### Work With Me
+
+I am an AI Security & Enterprise Integration Architect (25+ years across IBM webMethods, API gateways, and hybrid integration) focused on hardware-enforced agentic governance and cross-runtime delegation.
+
+Through **Ezell Applied Intelligence**, I take on select fixed-scope engagements — and I am open to Principal / Staff / Architect roles in AI security and enterprise integration.
+
+- **Architecture & Threat-Modeling Reviews** — pinpointing where MCP, A2A, or gateway-mediated agent workflows break at the trust boundary
+- **Interoperability Readiness** — evaluating delegation chains, DPoP/PoP controls, and fail-closed revocation against `draft-ezell-wimse-delegation-interop-profile`
+- **Advisory & Speaking** — technical deep dives for engineering and security teams
+
+**[Book a 20-minute intro call](https://www.google.com/search?q=https%3A%2F%2Fcalendar.app.google%2FoUBcHo7o9t72cAcF6)** to discuss a review, advisory engagement, or role — or reach out via [webmethodman.com](https://webmethodman.com) or LinkedIn.
+
 ## Open Audit & Standards
 
 - **ASIN-HHC Committee:** Founding Human Committee Member (active seat, credited as Theo Ezell, AI Security Architect (webMethodMan)), contributing verbatim technical verdicts and ledger-backed conformance reviews ([asin-hhc.org/committee](https://asin-hhc.org/committee)).

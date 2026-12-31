@@ -1,20 +1,20 @@
 # Sovereign Spine & Agentic Governance
 
-I design the deterministic foundations for autonomous enterprise systems. As a Principal Architect, I bridge the gap between legacy integration and high-assurance silicon-level trust.
+I design deterministic, hardware-enforced foundations for autonomous enterprise systems — bridging 25+ years of IBM webMethods and hybrid integration with silicon-level trust.
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--4109--4033-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-4109-4033)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--4109--4033-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-4109-4033)
+
+---
 
 ### Work With Me
 
-I am an AI Security & Enterprise Integration Architect (25+ years across IBM webMethods, API gateways, and hybrid integration) focused on hardware-enforced agentic governance and cross-runtime delegation.
+Open to **Principal / Staff / Architect** roles and fixed-scope engagements via **Ezell Applied Intelligence**:
 
-Through **Ezell Applied Intelligence**, I take on select fixed-scope engagements — and I am open to Principal / Staff / Architect roles in AI security and enterprise integration.
-
-- **Architecture & Threat-Modeling Reviews** — pinpointing where MCP, A2A, or gateway-mediated agent workflows break at the trust boundary
-- **Interoperability Readiness** — evaluating delegation chains, DPoP/PoP controls, and fail-closed revocation against `draft-ezell-wimse-delegation-interop-profile`
+- **Architecture & Threat-Modeling** — finding where MCP, A2A, or gateway-mediated workflows break at the trust boundary
+- **Interop Readiness** — delegation chains, DPoP/PoP, and fail-closed revocation against `draft-ezell-wimse-delegation-interop-profile`
 - **Advisory & Speaking** — technical deep dives for engineering and security teams
 
-[Book a 20-minute call](https://calendar.app.google/Vp7yFC7SjZmKthqJ9) to discuss a review, advisory engagement, or role — or reach out via [webmethodman.com](https://webmethodman.com) or [LinkedIn](https://linkedin.com/in/theoezell).
+**[Book a 20-minute call](https://calendar.app.google/Vp7yFC7SjZmKthqJ9)** to discuss a review, advisory engagement, or role — or reach out via [webmethodman.com](https://webmethodman.com) or [LinkedIn](https://linkedin.com/in/theoezell).
 
 ---
 
